@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="title description">
+  <title id="title">Small-group technology training</title>
+  <desc id="description">A facilitator uses a display to guide a small group through a lesson and hands-on practice.</desc>
+  <rect width="640" height="400" rx="20" fill="#F4F7FA"/>
+  <rect x="72" y="62" width="304" height="190" rx="15" fill="#0B2E4F"/>
+  <rect x="90" y="80" width="268" height="150" rx="7" fill="#DCEAF0"/>
+  <path d="M126 118h196M126 143h130M126 168h167" stroke="#005A70" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="324" cy="191" r="14" fill="#D7862D"/>
+  <path d="M211 252v27M170 281h83" stroke="#0B2E4F" stroke-width="11" stroke-linecap="round"/>
+  <path d="M474 138c-2-26 15-44 38-44s39 18 37 44l-5 41h-65z" fill="#005A70"/>
+  <circle cx="511" cy="145" r="26" fill="#E5B28D"/>
+  <path d="M481 140c2-29 17-42 33-42 17 0 29 13 31 34-13-4-24-12-30-21-9 13-20 23-34 29Z" fill="#0B2E4F"/>
+  <path d="M461 287c4-56 22-83 50-83s47 27 51 83" fill="#16445F"/>
+  <path d="M460 217 398 174" stroke="#E5B28D" stroke-width="13" stroke-linecap="round"/>
+  <circle cx="391" cy="169" r="9" fill="#E5B28D"/>
+  <circle cx="205" cy="320" r="24" fill="#D7862D"/>
+  <circle cx="298" cy="320" r="24" fill="#8CBAC3"/>
+  <circle cx="391" cy="320" r="24" fill="#005A70"/>
+  <path d="M167 371c3-29 16-43 38-43s35 14 38 43M260 371c3-29 16-43 38-43s35 14 38 43M353 371c3-29 16-43 38-43s35 14 38 43" fill="#0B2E4F"/>
+  <circle cx="135" cy="73" r="9" fill="#D7862D"/>
+  <path d="M402 74h120M402 87h78" stroke="#8CBAC3" stroke-width="5" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="title description">
+  <title id="title">Shared cloud document workflow</title>
+  <desc id="description">A document moves from a team draft to cloud review and then to an approved shared copy.</desc>
+  <rect width="640" height="400" rx="20" fill="#E8F0F4"/>
+  <path d="M110 202h410" stroke="#005A70" stroke-width="8" stroke-linecap="round"/>
+  <path d="m500 185 23 17-23 17" fill="none" stroke="#005A70" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <g>
+    <circle cx="130" cy="200" r="62" fill="#FFFFFF" stroke="#0B2E4F" stroke-width="4"/>
+    <circle cx="320" cy="200" r="76" fill="#0B2E4F"/>
+    <circle cx="510" cy="200" r="62" fill="#FFFFFF" stroke="#0B2E4F" stroke-width="4"/>
+  </g>
+  <path d="M105 170h40l15 15v47h-55z" fill="#F4F7FA" stroke="#005A70" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M145 170v17h15M116 199h30M116 211h24" stroke="#005A70" stroke-width="4" stroke-linecap="round"/>
+  <path d="M292 205a30 30 0 0 1 56-15 24 24 0 0 1 1 48h-57a17 17 0 0 1 0-33Z" fill="#F4F7FA"/>
+  <path d="M300 211h39M300 224h28" stroke="#005A70" stroke-width="5" stroke-linecap="round"/>
+  <path d="m489 202 14 14 27-32" fill="none" stroke="#005A70" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#0B2E4F">
+    <circle cx="99" cy="107" r="14"/><circle cx="130" cy="96" r="14"/><circle cx="161" cy="107" r="14"/>
+    <circle cx="479" cy="107" r="14"/><circle cx="510" cy="96" r="14"/><circle cx="541" cy="107" r="14"/>
+  </g>
+  <g fill="#8CBAC3">
+    <path d="M91 125h16v16H91zM122 114h16v16h-16zM153 125h16v16h-16z"/>
+    <path d="M471 125h16v16h-16zM502 114h16v16h-16zM533 125h16v16h-16z"/>
+  </g>
+  <circle cx="320" cy="93" r="9" fill="#D7862D"/>
+  <circle cx="320" cy="307" r="9" fill="#D7862D"/>
+  <path d="M320 102v22M320 276v22" stroke="#8CBAC3" stroke-width="4" stroke-dasharray="5 7"/>
+  <rect x="76" y="310" width="108" height="35" rx="17" fill="#005A70"/>
+  <rect x="266" y="310" width="108" height="35" rx="17" fill="#005A70"/>
+  <rect x="456" y="310" width="108" height="35" rx="17" fill="#005A70"/>
+</svg>

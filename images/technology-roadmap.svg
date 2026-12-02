@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="title description">
+  <title id="title">A manageable technology roadmap</title>
+  <desc id="description">Three connected stages show assessment, planning, and action, leading toward a clear goal.</desc>
+  <rect width="640" height="400" rx="20" fill="#E8F0F4"/>
+  <path d="M96 267c82-101 149-97 224-24s133 77 220-80" fill="none" stroke="#8CBAC3" stroke-width="13" stroke-linecap="round"/>
+  <path d="m517 151 23 4-2 23" fill="none" stroke="#8CBAC3" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="142" cy="224" r="48" fill="#0B2E4F"/>
+  <circle cx="320" cy="242" r="48" fill="#005A70"/>
+  <circle cx="494" cy="183" r="48" fill="#0B2E4F"/>
+  <path d="M124 221a18 18 0 1 1 36 0c0 12-18 25-18 25s-18-13-18-25Z" fill="#FFFFFF"/>
+  <circle cx="142" cy="220" r="5" fill="#005A70"/>
+  <path d="M297 229h46M302 242h36M308 255h24" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/>
+  <path d="m477 184 12 12 24-28" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="69" y="312" width="146" height="40" rx="20" fill="#FFFFFF" stroke="#C8D2DC" stroke-width="2"/>
+  <rect x="247" y="312" width="146" height="40" rx="20" fill="#FFFFFF" stroke="#C8D2DC" stroke-width="2"/>
+  <rect x="421" y="312" width="146" height="40" rx="20" fill="#FFFFFF" stroke="#C8D2DC" stroke-width="2"/>
+  <circle cx="90" cy="332" r="7" fill="#D7862D"/><circle cx="268" cy="332" r="7" fill="#D7862D"/><circle cx="442" cy="332" r="7" fill="#D7862D"/>
+  <path d="M111 332h80M289 332h80M463 332h80" stroke="#005A70" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="541" cy="81" r="27" fill="#D7862D"/>
+  <path d="M541 42v-15M541 135v-15M502 81h-15M595 81h-15M514 54l-11-11M579 119l-11-11M568 54l11-11M503 119l11-11" stroke="#D7862D" stroke-width="5" stroke-linecap="round"/>
+</svg>

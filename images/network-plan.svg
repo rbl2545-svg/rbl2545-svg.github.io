@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="title description">
+  <title id="title">Small office network plan</title>
+  <desc id="description">A central router connects workstations, a printer, and a protected internet gateway.</desc>
+  <rect width="640" height="400" rx="20" fill="#0B2E4F"/>
+  <path d="M320 190 135 95M320 190l185-95M320 210l-185 95M320 210l185 95M320 200V330" fill="none" stroke="#8CBAC3" stroke-width="4" stroke-dasharray="8 10"/>
+  <rect x="260" y="145" width="120" height="105" rx="18" fill="#FFFFFF"/>
+  <path d="M285 180h70M285 195h70M285 210h52" stroke="#005A70" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="345" cy="228" r="5" fill="#D7862D"/>
+  <g fill="#F4F7FA" stroke="#8CBAC3" stroke-width="3">
+    <rect x="80" y="55" width="110" height="80" rx="12"/>
+    <rect x="450" y="55" width="110" height="80" rx="12"/>
+    <rect x="80" y="265" width="110" height="80" rx="12"/>
+    <rect x="450" y="265" width="110" height="80" rx="12"/>
+  </g>
+  <g fill="#0B2E4F">
+    <rect x="100" y="72" width="70" height="44" rx="5"/>
+    <rect x="470" y="72" width="70" height="44" rx="5"/>
+    <rect x="100" y="282" width="70" height="44" rx="5"/>
+    <rect x="470" y="282" width="70" height="44" rx="5"/>
+  </g>
+  <g fill="#005A70">
+    <circle cx="112" cy="84" r="4"/><circle cx="482" cy="84" r="4"/>
+    <circle cx="112" cy="294" r="4"/><circle cx="482" cy="294" r="4"/>
+  </g>
+  <rect x="275" y="310" width="90" height="54" rx="10" fill="#FFFFFF"/>
+  <path d="M290 327h60v24h-60zM300 358h40" fill="none" stroke="#005A70" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="320" cy="296" r="10" fill="#D7862D"/>
+</svg>

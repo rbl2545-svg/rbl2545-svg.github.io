@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="title description">
+  <title id="title">Everyday cybersecurity habits</title>
+  <desc id="description">A protected device is paired with reminders to use strong passphrases, updates, and careful link checking.</desc>
+  <rect width="640" height="400" rx="20" fill="#0B2E4F"/>
+  <rect x="69" y="88" width="282" height="210" rx="16" fill="#FFFFFF"/>
+  <rect x="88" y="108" width="244" height="158" rx="8" fill="#DCEAF0"/>
+  <path d="M161 299h98l22 24H139z" fill="#8CBAC3"/>
+  <rect x="115" y="134" width="190" height="35" rx="9" fill="#FFFFFF"/>
+  <circle cx="135" cy="151" r="7" fill="#005A70"/>
+  <path d="m151 151 12 12 23-25" fill="none" stroke="#005A70" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M212 151h73" stroke="#0B2E4F" stroke-width="6" stroke-linecap="round"/>
+  <rect x="115" y="181" width="190" height="35" rx="9" fill="#FFFFFF"/>
+  <circle cx="135" cy="198" r="7" fill="#005A70"/>
+  <path d="m151 198 12 12 23-25" fill="none" stroke="#005A70" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M212 198h73" stroke="#0B2E4F" stroke-width="6" stroke-linecap="round"/>
+  <rect x="115" y="228" width="190" height="25" rx="9" fill="#FFFFFF"/>
+  <circle cx="135" cy="240" r="6" fill="#D7862D"/>
+  <path d="M152 240h70" stroke="#0B2E4F" stroke-width="5" stroke-linecap="round"/>
+  <path d="M464 77 553 112v73c0 65-42 105-89 130-47-25-89-65-89-130v-73z" fill="#005A70" stroke="#8CBAC3" stroke-width="5" stroke-linejoin="round"/>
+  <path d="m420 188 29 29 59-66" fill="none" stroke="#FFFFFF" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="404" cy="86" r="10" fill="#D7862D"/>
+  <circle cx="555" cy="250" r="9" fill="#D7862D"/>
+  <path d="M352 190h-27M360 277l-27 21M353 112l-26-16" stroke="#8CBAC3" stroke-width="4" stroke-dasharray="5 7"/>
+</svg>
