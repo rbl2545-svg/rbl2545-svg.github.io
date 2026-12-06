@@ -171,50 +171,52 @@ a:focus-visible {
   outline-offset: 3px;
 }
 
-html.has-collapsible-nav .menu-toggle {
-  display: inline-flex;
-}
+@media (max-width: 680px) {
+  html.has-collapsible-nav .menu-toggle {
+    display: inline-flex;
+  }
 
-html.has-collapsible-nav .site-nav {
-  display: none;
-  position: absolute;
-  z-index: 3;
-  top: calc(100% - 0.25rem);
-  right: 0;
-  width: min(24rem, 100%);
-  padding: 0.5rem;
-  border: 1px solid var(--line);
-  border-radius: 0.4rem;
-  background: var(--paper);
-  box-shadow: 0 12px 28px rgb(11 46 79 / 18%);
-}
+  html.has-collapsible-nav .site-nav {
+    display: none;
+    position: absolute;
+    z-index: 3;
+    top: calc(100% - 0.25rem);
+    right: 0;
+    width: min(24rem, 100%);
+    padding: 0.5rem;
+    border: 1px solid var(--line);
+    border-radius: 0.4rem;
+    background: var(--paper);
+    box-shadow: 0 12px 28px rgb(11 46 79 / 18%);
+  }
 
-html.has-collapsible-nav .site-nav.is-open {
-  display: block;
-}
+  html.has-collapsible-nav .site-nav.is-open {
+    display: block;
+  }
 
-html.has-collapsible-nav .site-nav ul {
-  align-items: stretch;
-  flex-direction: column;
-  gap: 0.2rem;
-}
+  html.has-collapsible-nav .site-nav ul {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 0.2rem;
+  }
 
-html.has-collapsible-nav .site-nav a,
-html.has-collapsible-nav .site-nav a.nav-contact {
-  display: flex;
-  min-height: 44px;
-  align-items: center;
-  margin: 0;
-  padding: 0.6rem 0.8rem;
-  font-size: 1rem;
-}
+  html.has-collapsible-nav .site-nav a,
+  html.has-collapsible-nav .site-nav a.nav-contact {
+    display: flex;
+    min-height: 44px;
+    align-items: center;
+    margin: 0;
+    padding: 0.6rem 0.8rem;
+    font-size: 1rem;
+  }
 
-html.has-collapsible-nav .site-nav a.nav-contact {
-  justify-content: flex-start;
-}
+  html.has-collapsible-nav .site-nav a.nav-contact {
+    justify-content: flex-start;
+  }
 
-html.has-collapsible-nav .site-nav a[aria-current="page"] {
-  box-shadow: inset 3px 0 var(--teal);
+  html.has-collapsible-nav .site-nav a[aria-current="page"] {
+    box-shadow: inset 3px 0 var(--teal);
+  }
 }
 
 .menu-icon {
